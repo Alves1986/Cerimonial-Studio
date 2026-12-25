@@ -166,9 +166,8 @@ export default function Pricing() {
         <div>
           <h4 className="font-display text-xl font-medium text-ink mb-2">Pagamento Seguro & Garantia</h4>
           <p className="text-stone text-sm font-light leading-relaxed">
-            Processamos todos os pagamentos via Stripe com criptografia de ponta a ponta. 
-            Cancele sua assinatura a qualquer momento diretamente pelo painel de controle. 
-            Sem taxas ocultas ou contratos de fidelidade.
+            Os pagamentos são processados pela Stripe; os dados do cartão não passam
+            pelos nossos servidores. Sem taxas ocultas ou contratos de fidelidade.
           </p>
         </div>
       </div>
